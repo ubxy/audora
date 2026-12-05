@@ -1,97 +1,92 @@
-# 🎧 Audora
+# Audora
 
 ### Listen freely. Sound better.
 
-**Audora** is an open-source, ad-free music player frontend built with Python, Flask, and [yt-dlp](https://github.com/yt-dlp/yt-dlp). It provides a clean music-listening experience with powerful audio customization features, built-in equalizer, sound effects, and download capabilities.
+**Audora is an open-source, ad-free music streaming experience built for people who want more control over how they listen to music.**
 
-Enjoy your favourite music without advertisements, customize your listening experience, and take control of your audio.
+Powered by Flask and yt-dlp, Audora brings music discovery, seamless playback, audio customization, and downloading capabilities together in a self-hosted web application.
 
----
-
-## ✨ Features
-
-- **🚫 Ad-Free Experience** – Enjoy uninterrupted music playback.
-- **🎵 Music Streaming** – Discover and play music using yt-dlp.
-- **🎚️ Audio Equalizer** – Customize audio frequencies to match your preferences.
-- **🔊 Sound Effects** – Enhance your listening experience with audio effects.
-- **⬇️ Music Downloads** – Download audio for offline listening.
-- **🌐 Web-Based Interface** – Access your music player through a browser.
-- **⚡ Lightweight Backend** – Powered by Python and Flask.
-- **🎨 Modern UI** – A clean and user-friendly music player interface.
-
-## 📸 Screenshots
-
-### Main Interface
-
-![Audora Main Interface](screenshots/screen1.png)
-
-### Music Player & Audio Controls
-
-![Audora Music Player](screenshots/screen2.png)
+No unnecessary distractions. No intrusive advertisements. Just music, your way.
 
 ---
 
-## 🛠️ Tech Stack
+## Preview
 
-| Technology | Purpose |
+<p align="center">
+  <img src="screenshots/screen1.png" alt="Audora — Main Interface" width="100%">
+  <br>
+  <em>Audora — Main Interface</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/screen2.png" alt="Audora — Music Player" width="100%">
+  <br>
+  <em>Audora — Music Player</em>
+</p>
+
+---
+
+## Features
+
+| Feature | Description |
 |---|---|
-| Python | Backend development |
-| Flask | Web application framework |
-| yt-dlp | Media extraction |
-| HTML5 | Frontend structure |
-| CSS3 | UI styling |
-| JavaScript | Frontend interactions |
+| **Ad-Free Listening** | Enjoy uninterrupted music without intrusive advertisements. |
+| **Music Streaming** | Search, discover, and stream music through yt-dlp. |
+| **Advanced Equalizer** | Fine-tune audio frequencies to create your preferred sound profile. |
+| **Audio Effects** | Customize and enhance your listening experience with sound effects. |
+| **Music Downloads** | Download supported audio content for offline listening. |
+| **Self-Hosted** | Run your own music streaming interface and retain control over your environment. |
+| **Web-Based Experience** | Access your personal music player from a browser. |
 
-## 🚀 Getting Started
+---
 
-Follow these instructions to run Audora locally.
+## Technology
 
-### Prerequisites
+Audora is built around a lightweight Python backend and an extensible media extraction architecture.
 
-- Python 3.9+
+- **Backend:** Python, Flask
+- **Media Extraction:** yt-dlp
+- **Audio Processing:** Equalizer and audio effects capabilities
+
+---
+
+## Getting Started
+
+### Requirements
+
+- Python 3.9 or later
+- FFmpeg
 - pip
-- FFmpeg (recommended for audio processing and conversion)
 
-### 1. Clone the Repository
+### Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/audora.git
 cd audora
 ```
 
-### 2. Create a Virtual Environment
+Create and activate a virtual environment:
 
 ```bash
 python -m venv venv
-```
-
-Activate it:
-
-**Linux / macOS**
-```bash
 source venv/bin/activate
 ```
 
-**Windows**
-```bash
-venv\Scripts\activate
-```
-
-### 3. Install Dependencies
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Application
+Launch Audora:
 
 ```bash
 python app.py
 ```
 
-### 5. Open in Browser
-
-Visit:
+Open the application:
 
 ```text
 http://127.0.0.1:5000
@@ -99,65 +94,66 @@ http://127.0.0.1:5000
 
 ---
 
-## 📁 Project Structure
+## Project Vision
 
-```text
-audora/
-│
-├── app.py
-├── requirements.txt
-├── screenshots/
-│   ├── screen1.png
-│   └── screen2.png
-│
-├── templates/
-│   └── index.html
-│
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│
-└── README.md
-```
+Audora is built around a simple idea: **music listening should be personal, uninterrupted, and customizable.**
 
-*The directory structure above is illustrative; adjust it to match your actual project.*
+The project aims to bring together the convenience of online music streaming and the flexibility of a self-hosted audio platform.
+
+Rather than being limited to a conventional music player, Audora focuses on giving listeners greater control over their audio experience through equalization, effects, and offline access.
 
 ---
 
-## 🎯 Project Goals
+## Roadmap
 
-Audora aims to provide an alternative music-listening interface focused on:
+Potential areas of future development:
 
-- A distraction-free listening experience.
-- Greater control over audio quality and sound.
-- A lightweight, self-hostable music player.
-- Open-source development and community contributions.
+- [ ] Customizable equalizer presets
+- [ ] Personal music library and playlists
+- [ ] Listening history and recently played tracks
+- [ ] Queue management and playback controls
+- [ ] Improved audio effects and sound profiles
+- [ ] Enhanced music discovery
+- [ ] User preferences and configuration management
+- [ ] Multi-device listening experience
 
-## 🤝 Contributing
+---
 
-Contributions, ideas, bug reports, and feature requests are welcome!
+## Contributing
 
-1. Fork this repository.
-2. Create a new feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Open a Pull Request.
+Audora is an open-source project, and contributions are welcome.
 
-## ⚖️ Disclaimer
+Whether it's improving the listening experience, introducing new audio capabilities, fixing issues, or proposing new features, community contributions can help shape the future of Audora.
 
-Audora is an independent open-source software project and is not affiliated with, endorsed by, or officially connected to YouTube or Google.
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement your changes.
+4. Submit a Pull Request.
 
-Audora provides a frontend interface and uses third-party tools such as yt-dlp. Users are responsible for ensuring that their use of the software complies with applicable laws, platform terms of service, and copyright requirements. Only download or use content that you are authorized to access and download.
+For major changes, consider opening an issue first to discuss the proposal.
 
-## 📜 License
+---
 
-This project is open-source. See the [LICENSE](LICENSE) file for details.
+## Disclaimer
+
+Audora is an independent, community-driven project and is not affiliated with, endorsed by, or officially connected to YouTube or Google.
+
+Audora uses yt-dlp for media extraction. Users are responsible for ensuring that their usage complies with applicable copyright laws, platform terms, and content licensing requirements. Download only content you are authorized to access and download.
+
+---
+
+## License
+
+Distributed under the license specified in the repository.
 
 ---
 
 <p align="center">
-  <b>🎧 Audora — Listen freely. Sound better.</b>
-  <br>
-  Made with ❤️ for music lovers.
+
+### Audora
+
+**Listen freely. Sound better.**
+
+An open-source music experience.
+
 </p>
