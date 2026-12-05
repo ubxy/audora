@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>{% block title %}Vela{% endblock %}</title>
+{% block head %}{% endblock %}
+<style>
+{% include 'css/style.css' %}
+{% block page_css %}{% endblock %}
+</style>
+</head>
+<body>
+{% block body %}{% endblock %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

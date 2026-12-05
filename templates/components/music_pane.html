@@ -1,0 +1,28 @@
+<section id="mpane" hidden>
+   <div class="music">
+    <div class="now">
+     <div class="art" id="art" aria-hidden="true">🎧</div>
+     <div class="ctl">
+      <h2 class="mt" id="mt"></h2><div class="ms" id="ms"></div>
+      <canvas id="viz" aria-hidden="true"></canvas>
+      <div class="seek"><span id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek"><span id="dur">0:00</span></div>
+      <div class="btns">
+       <button class="mb" id="loopa" aria-pressed="false" aria-label="Repeat"><svg viewBox="0 0 24 24"><path d="M17 3l3 3-3 3M4 11V9a3 3 0 013-3h13M7 21l-3-3 3-3M20 13v2a3 3 0 01-3 3H4"/></svg></button>
+       <button class="mb" id="back10" aria-label="Back 10 seconds"><svg viewBox="0 0 24 24"><path d="M5 5v5h5"/><path d="M5.6 10A8 8 0 1112 20"/></svg></button>
+       <button class="mb pp" id="pp" aria-pressed="false" aria-label="Play"><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+       <button class="mb" id="fwd10" aria-label="Forward 10 seconds"><svg viewBox="0 0 24 24"><path d="M19 5v5h-5"/><path d="M18.4 10A8 8 0 1012 20"/></svg></button>
+       <button class="mb" id="mute" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 010 6"/></svg></button>
+      </div>
+      <div class="vol"><svg viewBox="0 0 24 24" style="width:16px"><path d="M4 9v6h4l5 4V5L8 9z"/></svg><input type="range" id="vol" min="0" max="100" value="80" aria-label="Volume"></div>
+     </div>
+    </div>
+   </div>
+   <div class="panel"><div class="ph"><h3>Equalizer</h3><div class="pre" id="pre"></div></div><div class="eq" id="eq"></div></div>
+   <div class="panel"><div class="ph"><h3>Effects</h3><button class="chip" id="fxreset">Reset</button></div>
+    <div class="fx">
+     <label class="fxr">Reverb<input type="range" data-fx="rv" min="0" max="100" value="0"><output></output></label>
+     <label class="fxr">Delay<input type="range" data-fx="dl" min="0" max="100" value="0"><output></output></label>
+     <label class="fxr">Delay time<input type="range" data-fx="dt" min="50" max="900" value="300"><output></output></label>
+     <label class="fxr">Chorus<input type="range" data-fx="ch" min="0" max="100" value="0"><output></output></label>
+    </div></div>
+  </section>

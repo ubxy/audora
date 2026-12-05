@@ -1,0 +1,19 @@
+{# Usage: {% include 'components/top_bar.html' %} with `mode` = 'home' or 'player' #}
+<div class="top">
+  <div class="pill brand">
+    {% if mode == 'home' %}
+    <button id="menu" class="mb" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    {% else %}
+    <a class="mb" href="{{ url_for('index_url') }}" aria-label="Back to videos"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+    {% endif %}
+    <div class="logo"><i><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></i><span>Vela</span></div>
+  </div>
+  {% if mode == 'home' %}
+  <label class="pill search" id="sb"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+   <input id="q" type="search" placeholder="Search videos and channels" autocomplete="off" enterkeyhint="search" aria-label="Search">
+   <button id="clear" type="button" aria-label="Clear search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></label>
+  {% else %}
+  <label class="pill search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search up next" autocomplete="off" aria-label="Search up next"></label>
+  {% endif %}
+  <button class="pill avatar" id="acct" aria-label="Account">U</button>
+</div>
